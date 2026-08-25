@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+  <name>org.freedesktop.IBus.BoGoVN</name>
+  <description>BoGo Vietnamese input engine</description>
+  <exec>/usr/share/ibus-bogo/main.py --ibus</exec>
+  <version>0.1.0</version>
+  <author>bogo</author>
+  <license>GPL-3.0</license>
+  <homepage></homepage>
+  <textdomain>ibus-bogo</textdomain>
+  <engines>
+    <engine>
+      <name>bogo-vn</name>
+      <language>vi</language>
+      <license>GPL-3.0</license>
+      <author>bogo</author>
+      <icon></icon>
+      <layout>us</layout>
+      <longname>BoGo (Tiếng Việt)</longname>
+      <description>Bộ gõ tiếng Việt Telex/VNI</description>
+      <rank>90</rank>
+      <symbol>vi</symbol>
+    </engine>
+  </engines>
+</component>
